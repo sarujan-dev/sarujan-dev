@@ -57,13 +57,7 @@ A secure, role-based healthcare web platform connecting patients directly with v
 * **Features:** Emergency VOG Finder using Haversine distance ranking at SQL level, SLMC registry verification, rule-based appointment engine, automated email notifications, and QR-code clinic check-ins.
 * **Repository:** Private *(Access available upon request)*
 
----
 
-# 📊 GitHub Stats 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sarujan-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarujan-dev&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
 
 ---
 
