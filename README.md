@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 - 🎓 **HNDIT Undergraduate** at SLIATE (ATI Trincomalee).
-- 🚀 Passionate **Full Stack Web Developer** specializing in building complex, production-grade applications using **PHP, Laravel, and MySQL**.
+- 🚀 Passionate **Full Stack Developer** specializing in building complex, production-grade applications using **PHP, Laravel, and MySQL**.
 - 🛠️ Hands-on experience developing real-time systems, GPS tracking engines (Google Maps & Leaflet), automated workflows, and RESTful APIs.
 - ⚡ Currently exploring modern frontend/backend ecosystems including **React.js & Node.js**.
 - 🎯 Seeking a 6-month **Software Engineering / Full Stack Development Internship**.
@@ -92,19 +92,7 @@ A secure, role-based healthcare web platform connecting patients directly with v
 
 # 🎯 Goals
 - Secure a 6-month Internship as a **Software Engineer / Fullstack Developer**.
-- Master Full Stack Development across modern PHP & JavaScript ecosystems.
-- Contribute actively to impactful Open-Source software.
-
----
-
-# 💬 Favorite Quote 
-> *"Code is like humor. When you have to explain it, it's bad."* – Cory House
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sarujan-dev&label=Profile+Views&color=0e75b6&style=flat"/>
-</p>
+- Master Full Stack web & mobile App Development.
 
 ---
 
