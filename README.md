@@ -4,7 +4,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Web+Developer;PHP+%7C+Laravel+%7C+MySQL;JavaScript+%7C+Tailwind+CSS;Building+Real-Time+%26+GPS+Based+Systems!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;PHP+%7C+Laravel+%7C+MySQL;JavaScript+%7C+Tailwind+CSS;Building+Real-Time+%26+GPS+Based+Systems!" />
 </p>
 
 ---
