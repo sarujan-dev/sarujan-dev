@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm THANESWARAN SARUJAN</h1>
+<h1 align="center">Hi 👋, I'm SARUJAN</h1>
 <h3 align="center">
   Intern Software Engineer | Full Stack Developer | HNDIT Undergraduate @ SLIATE
 </h3>
