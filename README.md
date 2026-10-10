@@ -51,11 +51,7 @@ A full-stack, real-time web platform connecting customers with mobile vendors (f
 
 ---
 
-## 🏥 Mobility Health Care System
-A secure, role-based healthcare web platform connecting patients directly with verified VP and VOG doctors to accelerate emergency obstetric care access.
-* **Tech Stack:** `Laravel 11` `PHP 8.2` `MySQL` `Blade` `Tailwind CSS` `Leaflet Maps`
-* **Features:** Emergency VOG Finder using Haversine distance ranking at SQL level, SLMC registry verification, rule-based appointment engine, automated email notifications, and QR-code clinic check-ins.
-* **Repository:** Private *(Access available upon request)*
+
 
 
 
