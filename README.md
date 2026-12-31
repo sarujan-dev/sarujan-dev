@@ -1,91 +1,76 @@
-<h1 align="center">Hi 👋, I'm SARUJAN</h1>
-<h3 align="center">
-   Full Stack Developer | HNDIT Undergraduate @ SLIATE
-</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0506,100:ff2a23&text=Thaneswaran%20Sarujan&fontColor=fff6f2&fontSize=46&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&descSize=18" alt="Thaneswaran Sarujan, Aspiring Software Engineer and AI Engineer" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;PHP+%7C+Laravel+%7C+MySQL;JavaScript+%7C+Tailwind+CSS;Building+Real-Time+%26+GPS+Based+Systems!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2A23&center=true&vCenter=true&width=700&lines=Building+web+and+mobile+systems;Exploring+AI-powered+technologies;Voice+%26+OCR+tools+in+Tamil%2C+Sinhala+%26+English;Real-time+and+GPS-based+platforms" alt="What I do" />
+</p>
+
+<p align="center">
+  <a href="https://sarujan.pages.dev"><img src="https://img.shields.io/badge/Portfolio-ff2a23?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sarujan-thaneswaran-295184425/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=inspire&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sarujan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/sarujan__28"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
-- 🎓 **HNDIT Undergraduate** at SLIATE (ATI Trincomalee).
-- 🚀 Passionate **Full Stack Developer** specializing in building complex, production-grade applications using **PHP, Laravel, and MySQL**.
-- 🛠️ Hands-on experience developing real-time systems, GPS tracking engines (Google Maps & Leaflet), automated workflows, and RESTful APIs.
-- ⚡ Currently exploring modern frontend/backend ecosystems including **React.js & Node.js**.
-- 🎯 Seeking a 6-month **Software Engineering / Full Stack Development Internship**.
-- 💡 Fun Fact: **I love building solutions that solve real-world mobility and emergency accessibility challenges!**
+
+I enjoy building modern software, exploring AI-powered technologies, and solving real-world problems through innovative digital solutions.
+
+- 💼 **Intern AI Engineer** at the Secretariat of the Chief Secretary
+- 🎓 Completing my **HNDIT** at SLIATE, ATI Trincomalee
+- 📍 Based in **Trincomalee, Sri Lanka**
+- 🌱 Deepening my software engineering skills, project by project
+- 🗣️ Tamil (native) · English (intermediate) · Sinhala (basic)
 
 ---
 
-## 📬 Connect With Me 
-<p align="left">
-  <a href="https://linkedin.com/in/thaneswaran-sarujan" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/sarujan-dev" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:sarujan.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+## 🛠️ Tech Stack
+
+**Frontend**<br />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" />
+
+**Backend**<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi,rust" alt="Node.js, Express, PHP, Laravel, Python, FastAPI, Rust" />
+
+**Databases and tools**<br />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode" alt="MySQL, PostgreSQL, SQLite, Git, GitHub, VS Code" />
+
+**AI and voice**<br />
+`Whisper` `whisper.cpp` `Piper TTS` `Groq AI` `OCR`
 
 ---
 
-# 🛠 Tech Stack
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| 🤖 **[AI Robot Voice Assistant](https://github.com/sarujan-dev/ai-robot-eye-assistant)** | Voice assistant with a robot-eye interface, built for Tamil, English and Sinhala (speech recognition currently in Tamil and English) | Next.js, Node.js, FastAPI, Whisper |
+| 🎙️ **[VOXY](https://github.com/yashharie/VOXY-AI-Powered-Multilingual-Meeting-Transcription-System)** | Offline meeting transcription in Tamil, Sinhala and English, by Team Tesseract | Rust, Tauri, Svelte, whisper.cpp |
+| 🗳️ **[Digital Ambition 2027 Feedback](https://github.com/sarujan-dev/digital-ambition-2027-feedback)** | Trilingual public feedback platform with QR feedback and an admin dashboard | Laravel, React, MySQL |
+| 🏁 **[HorizonTrack](https://github.com/sarujan-dev/HorizonTrack)** | Attendance, lunch and team progress for the AI Horizon Buildathon | Next.js, Socket.IO, PostgreSQL |
+| 🏥 **[Mobility Health Care](https://github.com/sarujan-dev/mobility-healthcare)** | GPS-ranked emergency finder, appointments and QR clinic check-in | Laravel, MySQL, Leaflet |
+| 📄 **[TRISCRIPT](https://github.com/Rumeasiyan/triscript)** | Early-stage open-source library turning photos of forms into filled-in fields | OCR |
+| 🚚 **Mobility as a Service** | Live vendor tracking, online ordering and OTP-verified delivery *(private)* | Laravel, Google Maps API, Groq AI |
+| 📈 **TOME** | Tracks daily activities, work progress and personal growth *(private)* | Web application |
+
+---
+
+## 📊 GitHub Activity
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,bootstrap,tailwind,git,github,vscode" />
+  <img src="https://streak-stats.demolab.com?user=sarujan-dev&hide_border=true&background=0a0506&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" alt="GitHub streak" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
-
-## 🚚 Mobility as a Service (MaaS) Web Platform
-A full-stack, real-time web platform connecting customers with mobile vendors (food trucks, service vehicles) via live GPS tracking, online ordering, and delivery verification.
-* **Tech Stack:** `PHP` `Laravel` `MySQL` `Blade` `Google Maps API` `Groq AI`
-* **Features:** Live route tracking, 5-stage order management, OTP delivery check, vendor-customer chat, admin analytics.
-* **Repository:** Private *(Access available upon request)*
-
----
-
-
-
-
-
----
-
-# 🔥 GitHub Streak
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarujan-dev&theme=tokyonight&hide_border=true"/>
+  <b>Have a project, an idea or an opportunity? Let's build something great.</b><br />
+  <a href="mailto:sarujan.dev@gmail.com">sarujan.dev@gmail.com</a>
 </p>
 
----
-
-# ⚙️ Currently Working On
-- Building production-ready full-stack applications with Laravel & MySQL.
-- Expanding expertise in RESTful API development and database optimization.
-- Improving UI/UX designs with Tailwind CSS and responsive frameworks.
-
----
-
-# 📚 Currently Learning
-- React.js & Node.js
-- TypeScript
-- Next.js
-- Mongodb
-- Mobile Application Development
-
----
-
-# 🎯 Goals
-- Secure a 6-month Internship as a **Software Engineer / Fullstack Developer**.
-- Master Full Stack web & mobile App Development.
-
----
-
-<h3 align="center">
-  ⭐ Thanks for visiting my profile! Let's connect and build something awesome together.
-</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ff2a23,100:0a0506&section=footer" alt="" />
+</p>
