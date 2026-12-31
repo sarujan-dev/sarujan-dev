@@ -69,10 +69,9 @@ I enjoy building modern software, exploring AI-powered technologies, and solving
 ---
 
 <p align="center">
-  <b>Have a project, an idea or an opportunity? Let's build something great.</b><br />
-  <a href="mailto:sarujan.dev@gmail.com">sarujan.dev@gmail.com</a>
+  <a href="mailto:sarujan.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something great. Email sarujan.dev@gmail.com" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ff2a23,100:0a0506&section=footer" alt="" />
+  <a href="https://sarujan.pages.dev">sarujan.pages.dev</a> · Trincomalee, Sri Lanka
 </p>

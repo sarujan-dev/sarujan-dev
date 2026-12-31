@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle">
+<style>.w{animation:w 9s linear infinite}.w2{animation:w 15s linear infinite reverse}@keyframes w{to{transform:translateX(-1000px)}}
+.f{animation:f 4s ease-in-out infinite}@keyframes f{50%{transform:translate(10px,-9px)}}
+.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="r"><rect width="1000" height="260" rx="16"/></clipPath><radialGradient id="g"><stop stop-color="#8c1114"/><stop offset="1" stop-color="#8c1114" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#r)">
+<rect width="1000" height="260" fill="#0a0506"/>
+<ellipse cx="500" cy="150" rx="430" ry="170" fill="url(#g)"/>
+<g class="w2"><path d="M0 212 q 125 -34 250 0 q 125 34 250 0 q 125 -34 250 0 q 125 34 250 0 q 125 -34 250 0 q 125 34 250 0 q 125 -34 250 0 q 125 34 250 0 V260 H0 Z" fill="#ff2a23" opacity=".3"/></g>
+<g class="w"><path d="M0 228 q 125 -28 250 0 q 125 28 250 0 q 125 -28 250 0 q 125 28 250 0 q 125 -28 250 0 q 125 28 250 0 q 125 -28 250 0 q 125 28 250 0 V260 H0 Z" fill="#ff2a23" opacity=".75"/></g>
+<g font-family="Impact,'Arial Narrow',sans-serif" font-size="46" fill="#fff6f2"><text x="500" y="82">LET'S BUILD <tspan fill="#ff2a23">SOMETHING GREAT.</tspan></text></g>
+<text x="500" y="118" font-size="17" fill="#c9b9b6">Have a project, an idea or an opportunity to collaborate?</text>
+<rect x="340" y="140" width="320" height="42" rx="21" fill="#ffffff14" stroke="#ff2a23"/>
+<text x="500" y="167" font-size="18" font-weight="600" fill="#fff6f2">sarujan.dev@gmail.com<tspan class="c" fill="#ff2a23"> ▍</tspan></text>
+<g transform="translate(70 40)"><g class="f" style="animation-delay:0s"><path d="M0 0l18 7-8 3-3 8z" fill="#ffd02e" stroke="#fff"/><rect x="12" y="15" width="76" height="22" rx="5" fill="#ffd02e"/><text x="50" y="31" font-size="13" font-weight="700" fill="#14080a" text-anchor="middle">Frontend</text></g></g><g transform="translate(150 150)"><g class="f" style="animation-delay:-1s"><path d="M0 0l18 7-8 3-3 8z" fill="#ff4f93" stroke="#fff"/><rect x="12" y="15" width="72" height="22" rx="5" fill="#ff4f93"/><text x="48" y="31" font-size="13" font-weight="700" fill="#14080a" text-anchor="middle">Backend</text></g></g><g transform="translate(880 36)"><g class="f" style="animation-delay:-2s"><path d="M0 0l18 7-8 3-3 8z" fill="#5b8cff" stroke="#fff"/><rect x="12" y="15" width="64" height="22" rx="5" fill="#5b8cff"/><text x="44" y="31" font-size="13" font-weight="700" fill="#14080a" text-anchor="middle">Design</text></g></g><g transform="translate(800 148)"><g class="f" style="animation-delay:-3s"><path d="M0 0l18 7-8 3-3 8z" fill="#a06bff" stroke="#fff"/><rect x="12" y="15" width="36" height="22" rx="5" fill="#a06bff"/><text x="30" y="31" font-size="13" font-weight="700" fill="#14080a" text-anchor="middle">AI</text></g></g>
+</g></svg>
