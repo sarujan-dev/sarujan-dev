@@ -33,7 +33,11 @@
 <p align="center"><img src="assets/head-activity.svg" width="100%" alt="GitHub activity" /></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sarujan-dev&hide_border=true&background=0a0506&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" alt="GitHub streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarujan-dev&bg_color=0f0608&color=c9b9b6&title_color=fff6f2&line=ff2a23&point=fff6f2&area=true&area_color=ff2a23&hide_border=true&radius=16&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sarujan-dev&hide_border=true&background=0f0608&border_radius=16&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" width="100%" alt="GitHub streak" />
 </p>
 
 <p align="center">
