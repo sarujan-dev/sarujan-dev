@@ -3,25 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://sarujan.pages.dev"><img src="https://img.shields.io/badge/Portfolio-ff2a23?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sarujan-thaneswaran-295184425/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=inspire&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sarujan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/sarujan__28"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://sarujan.pages.dev"><img src="assets/links/portfolio.svg" width="24%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sarujan-thaneswaran-295184425/"><img src="assets/links/linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="mailto:sarujan.dev@gmail.com"><img src="assets/links/email.svg" width="24%" alt="Email" /></a>
+  <a href="https://www.instagram.com/sarujan__28"><img src="assets/links/instagram.svg" width="24%" alt="Instagram" /></a>
 </p>
 
 ---
 
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Technologies I work with" /></p>
 
-## 👨‍💻 About Me
-
-I enjoy building modern software, exploring AI-powered technologies, and solving real-world problems through innovative digital solutions.
-
-- 💼 **Intern AI Engineer** at the Secretariat of the Chief Secretary
-- 🎓 Completing my **HNDIT** at SLIATE, ATI Trincomalee
-- 📍 Based in **Trincomalee, Sri Lanka**
-- 🌱 Deepening my software engineering skills, project by project
-- 🗣️ Tamil (native) · English (intermediate) · Sinhala (basic)
+<p align="center"><img src="assets/about.svg" width="100%" alt="About me: I enjoy building modern software, exploring AI-powered technologies, and solving real-world problems. Intern AI Engineer at the Secretariat of the Chief Secretary, completing HNDIT at SLIATE, based in Trincomalee, Sri Lanka. Tamil, English and Sinhala." /></p>
 
 ---
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72" font-family="'Segoe UI',Arial,sans-serif">
+<style>.bob{animation:b 3s ease-in-out infinite -1.4s}@keyframes b{50%{transform:translateY(-4px)}}
+.edge{stroke-dasharray:90 520;animation:e 3.5s linear infinite -1.6s}@keyframes e{to{stroke-dashoffset:-610}}
+.shine{animation:s 5s ease-in-out infinite 1s}@keyframes s{0%,60%{transform:translateX(-90px) skewX(-20deg)}100%{transform:translateX(330px) skewX(-20deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="c"><rect x="2" y="6" width="236" height="60" rx="30"/></clipPath>
+<g clip-path="url(#c)"><rect x="2" y="6" width="236" height="60" fill="#14080a"/><rect class="shine" y="0" width="40" height="72" fill="#ffffff1a"/></g>
+<rect x="2" y="6" width="236" height="60" rx="30" fill="none" stroke="#4a2f2f"/><rect class="edge" x="2" y="6" width="236" height="60" rx="30" fill="none" stroke="#ea4335" stroke-width="2.5"/>
+<g class="bob"><circle cx="34" cy="36" r="21" fill="#ea4335"/><path transform="translate(23 25) scale(0.9166666666666666)" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#fff"/></g>
+<text x="64" y="33" font-size="15" font-weight="700" fill="#fff6f2">Email</text><text x="64" y="50" font-size="11" fill="#c9b9b6">sarujan.dev@gmail.com</text></svg>
