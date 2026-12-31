@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0506,100:ff2a23&text=Thaneswaran%20Sarujan&fontColor=fff6f2&fontSize=46&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%7C%20AI%20Engineer&descAlignY=58&descSize=18" alt="Thaneswaran Sarujan, Aspiring Software Engineer and AI Engineer" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF2A23&center=true&vCenter=true&width=700&lines=Building+web+and+mobile+systems;Exploring+AI-powered+technologies;Voice+%26+OCR+tools+in+Tamil%2C+Sinhala+%26+English;Real-time+and+GPS-based+platforms" alt="What I do" />
+  <a href="https://sarujan.pages.dev"><img src="assets/banner.webp" width="100%" alt="Hello, I'm Sarujan. Aspiring Software Engineer and AI Engineer in Trincomalee, Sri Lanka" /></a>
 </p>
 
 <p align="center">
@@ -15,6 +11,8 @@
 
 ---
 
+<p align="center"><img src="assets/ticker.svg" width="100%" alt="Technologies I work with" /></p>
+
 ## 👨‍💻 About Me
 
 I enjoy building modern software, exploring AI-powered technologies, and solving real-world problems through innovative digital solutions.
@@ -24,6 +22,10 @@ I enjoy building modern software, exploring AI-powered technologies, and solving
 - 📍 Based in **Trincomalee, Sri Lanka**
 - 🌱 Deepening my software engineering skills, project by project
 - 🗣️ Tamil (native) · English (intermediate) · Sinhala (basic)
+
+---
+
+<p align="center"><img src="assets/terminal.svg" width="720" alt="Code snippet describing Sarujan" /></p>
 
 ---
 
