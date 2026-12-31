@@ -9,35 +9,15 @@
   <a href="https://www.instagram.com/sarujan__28"><img src="assets/links/instagram.svg" width="24%" alt="Instagram" /></a>
 </p>
 
----
-
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Technologies I work with" /></p>
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="About me: I enjoy building modern software, exploring AI-powered technologies, and solving real-world problems. Intern AI Engineer at the Secretariat of the Chief Secretary, completing HNDIT at SLIATE, based in Trincomalee, Sri Lanka. Tamil, English and Sinhala." /></p>
 
----
-
 <p align="center"><img src="assets/terminal.svg" width="720" alt="Code snippet describing Sarujan" /></p>
 
----
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Tech stack: HTML5, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, Express, PHP, Laravel, Python, FastAPI, Rust, Socket.IO, MySQL, PostgreSQL, SQLite, Git, GitHub, Prisma, Tauri, Svelte, Whisper, whisper.cpp, Piper TTS, Groq AI, OCR" /></p>
 
-## 🛠️ Tech Stack
-
-**Frontend**<br />
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" />
-
-**Backend**<br />
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi,rust" alt="Node.js, Express, PHP, Laravel, Python, FastAPI, Rust" />
-
-**Databases and tools**<br />
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode" alt="MySQL, PostgreSQL, SQLite, Git, GitHub, VS Code" />
-
-**AI and voice**<br />
-`Whisper` `whisper.cpp` `Piper TTS` `Groq AI` `OCR`
-
----
-
-## 🚀 Featured Projects
+<p align="center"><img src="assets/head-projects.svg" width="100%" alt="Featured projects" /></p>
 
 <p align="center">
   <a href="https://github.com/sarujan-dev/ai-robot-eye-assistant"><img src="assets/projects/robot.svg" width="49%" alt="AI ROBOT VOICE ASSISTANT" /></a>
@@ -50,15 +30,11 @@
   <a href="mailto:sarujan.dev@gmail.com?subject=Access%20to%20TOME"><img src="assets/projects/tome.svg" width="49%" alt="TOME" /></a>
 </p>
 
----
-
-## 📊 GitHub Activity
+<p align="center"><img src="assets/head-activity.svg" width="100%" alt="GitHub activity" /></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sarujan-dev&hide_border=true&background=0a0506&ring=ff2a23&fire=ff2a23&currStreakLabel=ff2a23&sideNums=fff6f2&currStreakNum=fff6f2&sideLabels=c9b9b6&dates=c9b9b6" alt="GitHub streak" />
 </p>
-
----
 
 <p align="center">
   <a href="mailto:sarujan.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something great. Email sarujan.dev@gmail.com" /></a>
