@@ -47,16 +47,16 @@ I enjoy building modern software, exploring AI-powered technologies, and solving
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| 🤖 **[AI Robot Voice Assistant](https://github.com/sarujan-dev/ai-robot-eye-assistant)** | Voice assistant with a robot-eye interface, built for Tamil, English and Sinhala (speech recognition currently in Tamil and English) | Next.js, Node.js, FastAPI, Whisper |
-| 🎙️ **[VOXY](https://github.com/yashharie/VOXY-AI-Powered-Multilingual-Meeting-Transcription-System)** | Offline meeting transcription in Tamil, Sinhala and English, by Team Tesseract | Rust, Tauri, Svelte, whisper.cpp |
-| 🗳️ **[Digital Ambition 2027 Feedback](https://github.com/sarujan-dev/digital-ambition-2027-feedback)** | Trilingual public feedback platform with QR feedback and an admin dashboard | Laravel, React, MySQL |
-| 🏁 **[HorizonTrack](https://github.com/sarujan-dev/HorizonTrack)** | Attendance, lunch and team progress for the AI Horizon Buildathon | Next.js, Socket.IO, PostgreSQL |
-| 🏥 **[Mobility Health Care](https://github.com/sarujan-dev/mobility-healthcare)** | GPS-ranked emergency finder, appointments and QR clinic check-in | Laravel, MySQL, Leaflet |
-| 📄 **[TRISCRIPT](https://github.com/Rumeasiyan/triscript)** | Early-stage open-source library turning photos of forms into filled-in fields | OCR |
-| 🚚 **Mobility as a Service** | Live vendor tracking, online ordering and OTP-verified delivery *(private)* | Laravel, Google Maps API, Groq AI |
-| 📈 **TOME** | Tracks daily activities, work progress and personal growth *(private)* | Web application |
+<p align="center">
+  <a href="https://github.com/sarujan-dev/ai-robot-eye-assistant"><img src="assets/projects/robot.svg" width="49%" alt="AI ROBOT VOICE ASSISTANT" /></a>
+  <a href="https://github.com/yashharie/VOXY-AI-Powered-Multilingual-Meeting-Transcription-System"><img src="assets/projects/voxy.svg" width="49%" alt="VOXY" /></a>
+  <a href="https://github.com/sarujan-dev/digital-ambition-2027-feedback"><img src="assets/projects/feedback.svg" width="49%" alt="DIGITAL AMBITION 2027" /></a>
+  <a href="https://github.com/sarujan-dev/HorizonTrack"><img src="assets/projects/horizon.svg" width="49%" alt="HORIZONTRACK" /></a>
+  <a href="https://github.com/sarujan-dev/mobility-healthcare"><img src="assets/projects/healthcare.svg" width="49%" alt="MOBILITY HEALTH CARE" /></a>
+  <a href="https://github.com/Rumeasiyan/triscript"><img src="assets/projects/triscript.svg" width="49%" alt="TRISCRIPT" /></a>
+  <a href="mailto:sarujan.dev@gmail.com?subject=Access%20to%20Mobility%20as%20a%20Service"><img src="assets/projects/maas.svg" width="49%" alt="MOBILITY AS A SERVICE" /></a>
+  <a href="mailto:sarujan.dev@gmail.com?subject=Access%20to%20TOME"><img src="assets/projects/tome.svg" width="49%" alt="TOME" /></a>
+</p>
 
 ---
 
